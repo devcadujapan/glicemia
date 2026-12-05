@@ -1,0 +1,15 @@
+{
+  "name": "Minha Glicemia",
+  "short_name": "Glicemia",
+  "description": "Registro simples de glicemia",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF7FF",
+  "theme_color": "#0B7BD6",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
