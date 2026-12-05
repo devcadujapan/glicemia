@@ -53,7 +53,7 @@ https://SEU-USUARIO.github.io/glicemia/
 - **Android (Chrome):** abra o endereço, toque no menu ⋮ e escolha **Adicionar à tela inicial** (ou **Instalar app**).
 - **iPhone (Safari):** abra o endereço, toque em **Compartilhar** e escolha **Adicionar à Tela de Início**.
 
-## Onde ficam os dados
+## Onde estão os dados
 
 Os registros são salvos **apenas no navegador do seu aparelho** (`localStorage`, chave `glicemia_registros`). Nada é enviado para a internet.
 
